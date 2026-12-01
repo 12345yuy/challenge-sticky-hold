@@ -1,0 +1,16 @@
+# Example configuration for challenge-sticky-hold.
+# Copy to config.yaml and edit. NEVER commit a real config: all values
+# below are placeholders. Do not put real site names, account names,
+# credentials, or internal addresses in any committed file.
+#
+# state_file: where the sticky-hold state JSON is kept (git-ignored).
+state_file: challenge_state.json
+# retry_on_challenge: policy switch. false means: on a challenge hit,
+# never retry — hold and hand over to a human.
+retry_on_challenge: false
+# escalate_on_repeat: policy switch. true means: a second challenge
+# from the same site escalates that site to class D (closed to all
+# automation) pending human review.
+escalate_on_repeat: true
+# class_d_requires: what must happen before a class-D site is used again.
+class_d_requires: human review
